@@ -851,6 +851,4 @@ export default function App() {
       )}
     </div>
   );
-}git add. 
-git commit -m "added bird logo"
-git push 
+}
