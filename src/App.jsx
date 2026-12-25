@@ -21,7 +21,7 @@ function LaunchScreen({ onStart }) {
         transition={{ duration: 2, repeat: Infinity }}
         className="text-8xl mb-8"
       >
-        🐦‍⬛
+        <img src="/bird.png" alt="Fatty Bird" className="w-64 h-64 object-cover rounded-3xl" />
       </motion.div>
       <motion.h1
         className="text-4xl md:text-6xl font-black text-white tracking-wider"
@@ -156,7 +156,7 @@ function HeroSection() {
           transition={{ duration: 1, delay: 0.3 }}
           className="text-9xl md:text-[12rem] mb-6 select-none"
         >
-          🐦‍⬛
+          <img src="/bird.png" alt="Fatty Bird" className="w-64 h-64 object-cover rounded-3xl" />
         </motion.div>
 
         <motion.h1
@@ -275,7 +275,7 @@ function LoreSection() {
       title: 'The Thin Bird',
       content: 'He was small. He was thin. He had a dream as big as the sky. But the sky doesn\'t care about dreams. And neither do the pigs.',
       mood: 'optimistic',
-      emoji: '🐦',
+      emoji: '<img src="/bird.png" alt="Fatty Bird" className="w-64 h-64 object-cover rounded-3xl" />',
     },
     {
       number: '02',
@@ -851,4 +851,6 @@ export default function App() {
       )}
     </div>
   );
-}
+}git add. 
+git commit -m "added bird logo"
+git push 
